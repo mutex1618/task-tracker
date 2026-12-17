@@ -1,6 +1,6 @@
 # task-tracker
 
-CLI lightweight program to manage and track tasks on your terminal.
+CLI lightweight program to manage and track tasks on your terminal. also sample solution for the [task-tracker](https://roadmap.sh/projects/task-tracker) challenge from [roadmap.sh](https://roadmap.sh)
 
 ## usage
 
@@ -10,22 +10,22 @@ Run the `parse.py` file and provide the name of the operation that you want to p
 
 **Creating new task:**
 ```bash
-add {your task's description}
+add {your task description}
 ```
 
 **Removing task:**
 ```bash
-delete {your intended task's id}
+delete {your intended task id}
 ```
 
 **Changing description:**
 ```bash
-update {task's id} {task's description}
+update {task id} {task description}
 ```
 
 **Changing state:**
 ```bash
-mark {state} {task's id}
+mark {state} {task id}
 ```
 
 **Listing tasks (you can list all tasks or list tasks that have certain state):**
@@ -35,3 +35,5 @@ list {state}
 
 ## todo
 error handling correctly in the case arguments type don't match.
+
+
